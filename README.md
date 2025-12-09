@@ -6,4 +6,4 @@ In this tutorial ([Open in Youtube](https://youtu.be/MdOf_18szLs?si=WTutzCG_uGiH
 # Screenshot
 Here we have project screenshot :
 
-![screenshot](screenshot.png)
+![screenshot](screenshot.png) 
